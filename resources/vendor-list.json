@@ -1,8 +1,8 @@
 {
     "gvlSpecificationVersion": 3,
-    "vendorListVersion": 187,
+    "vendorListVersion": 188,
     "tcfPolicyVersion": 5,
-    "lastUpdated": "2026-11-26T16:00:19Z",
+    "lastUpdated": "2026-12-03T16:00:19Z",
     "purposes": {
         "1": {
             "id": 1,
@@ -12291,7 +12291,7 @@
         },
         "315": {
             "id": 315,
-            "name": "Celtra Inc.",
+            "name": "Celtra Inc",
             "purposes": [
                 2,
                 4,
@@ -18865,21 +18865,17 @@
             "name": "Kairos Fire",
             "purposes": [
                 1,
-                2,
+                3,
                 7,
-                8,
                 9,
                 10
             ],
             "legIntPurposes": [],
-            "flexiblePurposes": [
-                7,
-                8,
-                9,
-                10
-            ],
+            "flexiblePurposes": [],
             "specialPurposes": [],
-            "features": [],
+            "features": [
+                1
+            ],
             "specialFeatures": [
                 1
             ],
@@ -18890,28 +18886,26 @@
                 {
                     "langId": "en",
                     "privacy": "https://kairosfire.com/privacy-policy/",
-                    "legIntClaim": "https://kairosfire.com/term-of-use/"
+                    "legIntClaim": ""
                 },
                 {
                     "langId": "fr",
                     "privacy": "https://kairosfire.com/privacy-policy/",
-                    "legIntClaim": "https://kairosfire.com/term-of-use/"
+                    "legIntClaim": ""
                 }
             ],
             "usesNonCookieAccess": true,
             "dataRetention": {
                 "stdRetention": 395,
-                "purposes": {
-                    "2": 390
-                },
+                "purposes": [],
                 "specialPurposes": []
             },
             "dataDeclaration": [
-                1,
                 2,
                 3,
                 8,
                 9,
+                10,
                 11
             ],
             "deviceStorageDisclosureUrl": "https://iab.kairosfire.com/kairos_device_storage_disclosure.json"
@@ -20050,7 +20044,7 @@
                     "8": 548
                 },
                 "specialPurposes": {
-                    "1": 0,
+                    "1": 30,
                     "2": 548,
                     "3": 0
                 }
@@ -20860,13 +20854,13 @@
             "urls": [
                 {
                     "langId": "en",
-                    "privacy": "https://truedata.co/assets/TrueData-Privacy-Policy.pdf",
-                    "legIntClaim": "https://truedata.co/assets/TrueData-Privacy-Policy.pdf"
+                    "privacy": "https://truedata.co/privacy.html",
+                    "legIntClaim": "https://truedata.co/privacy.html"
                 },
                 {
                     "langId": "en",
-                    "privacy": "https://truedata.co/assets/TrueData-Advertising-Privacy-Policy.pdf",
-                    "legIntClaim": "https://truedata.co/assets/TrueData-Advertising-Privacy-Policy.pdf"
+                    "privacy": "https://truedata.co/advertising-privacy.html",
+                    "legIntClaim": "https://truedata.co/advertising-privacy.html"
                 }
             ],
             "usesNonCookieAccess": true,
@@ -24393,10 +24387,12 @@
             "legIntPurposes": [],
             "flexiblePurposes": [],
             "specialPurposes": [
+                1,
                 2
             ],
             "features": [
                 1,
+                2,
                 3
             ],
             "specialFeatures": [
@@ -24423,8 +24419,10 @@
                 2,
                 3,
                 4,
+                6,
                 8,
                 9,
+                10,
                 11
             ],
             "deviceStorageDisclosureUrl": "https://www.axprtbggl.com/deviceStorage.json"
@@ -29355,7 +29353,7 @@
         },
         "867": {
             "id": 867,
-            "name": "Mintegral International Limited",
+            "name": "Mintegral",
             "purposes": [
                 1,
                 3,
@@ -30602,6 +30600,8 @@
                 3
             ],
             "features": [
+                1,
+                2,
                 3
             ],
             "specialFeatures": [
@@ -30626,6 +30626,7 @@
             "dataDeclaration": [
                 1,
                 2,
+                3,
                 4,
                 6,
                 8,
@@ -31778,19 +31779,16 @@
             "name": "INIS sp. zo.o.",
             "purposes": [
                 1,
+                2,
                 3,
                 4,
                 5,
                 6,
                 7,
-                8,
-                10
-            ],
-            "legIntPurposes": [],
-            "flexiblePurposes": [
-                7,
                 8
             ],
+            "legIntPurposes": [],
+            "flexiblePurposes": [],
             "specialPurposes": [],
             "features": [],
             "specialFeatures": [],
@@ -31809,9 +31807,7 @@
             "dataRetention": {
                 "stdRetention": 30,
                 "purposes": {
-                    "3": 365,
-                    "5": 365,
-                    "10": 365
+                    "5": 365
                 },
                 "specialPurposes": []
             },
@@ -35891,15 +35887,20 @@
             ],
             "usesNonCookieAccess": false,
             "dataRetention": {
-                "stdRetention": 180,
-                "purposes": [],
+                "stdRetention": 90,
+                "purposes": {
+                    "2": 2,
+                    "9": 7
+                },
                 "specialPurposes": []
             },
             "dataDeclaration": [
                 1,
-                3
+                3,
+                4,
+                5
             ],
-            "deviceStorageDisclosureUrl": "https://ads.sqadsrvr.com/GDPR-Transparency-and-Consent-Framework/vendor.json"
+            "deviceStorageDisclosureUrl": "https://onemarket.sqreemtech.com/GDPR-Transparency-and-Consent-Framework/vendor.json"
         },
         "1043": {
             "id": 1043,
@@ -40041,7 +40042,6 @@
                 2,
                 3,
                 4,
-                6,
                 7,
                 8,
                 9,
@@ -40051,7 +40051,8 @@
             "legIntPurposes": [],
             "flexiblePurposes": [],
             "specialPurposes": [
-                1
+                1,
+                2
             ],
             "features": [
                 1,
@@ -42039,20 +42040,27 @@
             "legIntPurposes": [
                 2,
                 7,
+                8,
+                9,
                 10
             ],
             "flexiblePurposes": [],
             "specialPurposes": [
+                1,
                 2,
                 3
             ],
             "features": [
+                1,
+                2,
                 3
             ],
-            "specialFeatures": [],
-            "cookieMaxAgeSeconds": null,
-            "usesCookies": false,
-            "cookieRefresh": false,
+            "specialFeatures": [
+                1
+            ],
+            "cookieMaxAgeSeconds": 31536000,
+            "usesCookies": true,
+            "cookieRefresh": true,
             "urls": [
                 {
                     "langId": "en",
@@ -42062,9 +42070,10 @@
             ],
             "usesNonCookieAccess": true,
             "dataRetention": {
-                "stdRetention": 1095,
+                "stdRetention": 548,
                 "purposes": [],
                 "specialPurposes": {
+                    "1": 365,
                     "2": 365,
                     "3": 365
                 }
@@ -42072,7 +42081,14 @@
             "dataDeclaration": [
                 1,
                 2,
+                3,
+                4,
+                5,
                 6,
+                7,
+                8,
+                9,
+                10,
                 11
             ],
             "deviceStorageDisclosureUrl": "https://docs.arcspan.com/arcspan.json"
@@ -47400,7 +47416,10 @@
             ],
             "legIntPurposes": [],
             "flexiblePurposes": [],
-            "specialPurposes": [],
+            "specialPurposes": [
+                1,
+                2
+            ],
             "features": [],
             "specialFeatures": [],
             "overflow": {
@@ -47418,12 +47437,18 @@
             ],
             "usesNonCookieAccess": true,
             "dataRetention": {
-                "stdRetention": 365,
                 "purposes": {
+                    "2": 365,
+                    "7": 365,
+                    "8": 365,
                     "9": 180,
-                    "10": 180
+                    "10": 180,
+                    "11": 365
                 },
-                "specialPurposes": []
+                "specialPurposes": {
+                    "1": 180,
+                    "2": 180
+                }
             },
             "dataDeclaration": [
                 1,
@@ -50065,6 +50090,7 @@
             "name": "PGAM Media LLC",
             "purposes": [
                 1,
+                2,
                 3,
                 4,
                 5,
@@ -50075,7 +50101,9 @@
                 10
             ],
             "legIntPurposes": [],
-            "flexiblePurposes": [],
+            "flexiblePurposes": [
+                2
+            ],
             "specialPurposes": [
                 3
             ],
@@ -50714,22 +50742,21 @@
                 1,
                 2,
                 3,
-                4,
                 5,
-                6,
-                9,
-                11
-            ],
-            "legIntPurposes": [
                 7,
                 8,
-                10
+                9,
+                10,
+                11
             ],
+            "legIntPurposes": [],
             "flexiblePurposes": [],
             "specialPurposes": [
-                1
+                1,
+                2
             ],
             "features": [
+                1,
                 3
             ],
             "specialFeatures": [],
@@ -55829,10 +55856,7 @@
             "id": 1467,
             "name": "LoudEcho",
             "purposes": [
-                1,
-                3,
-                5,
-                6
+                1
             ],
             "legIntPurposes": [
                 2,
@@ -55850,9 +55874,7 @@
                 2,
                 3
             ],
-            "features": [
-                1
-            ],
+            "features": [],
             "specialFeatures": [],
             "overflow": {
                 "httpGetLimit": 32
@@ -55870,14 +55892,8 @@
             "usesNonCookieAccess": true,
             "dataRetention": {
                 "stdRetention": 720,
-                "purposes": {
-                    "9": 1825,
-                    "10": 1825
-                },
-                "specialPurposes": {
-                    "1": 1825,
-                    "3": 1825
-                }
+                "purposes": [],
+                "specialPurposes": []
             },
             "dataDeclaration": [
                 1,
@@ -55885,7 +55901,6 @@
                 3,
                 6,
                 8,
-                10,
                 11
             ],
             "deviceStorageDisclosureUrl": "https://www.loudecho.ai/cookies_disclosure.json"
@@ -58951,7 +58966,7 @@
                     "legIntClaim": "https://panxo.ai/legal/legitimate-interest"
                 }
             ],
-            "usesNonCookieAccess": false,
+            "usesNonCookieAccess": true,
             "dataRetention": {
                 "stdRetention": 365,
                 "purposes": {
@@ -58962,6 +58977,7 @@
             },
             "dataDeclaration": [
                 1,
+                2,
                 3,
                 6,
                 8,
@@ -64117,7 +64133,7 @@
                 2,
                 11
             ],
-            "deviceStorageDisclosureUrl": "https://thank-you-assets.s3.eu-west-1.amazonaws.com/tya-device-storage-disclosure.json"
+            "deviceStorageDisclosureUrl": "https://assets.thankyouanalytics.com/tya-device-storage-disclosure.json"
         },
         "1631": {
             "id": 1631,
@@ -66286,6 +66302,58 @@
             ],
             "deviceStorageDisclosureUrl": "https://static.cmngrp.com/device-storage.json"
         },
+        "1671": {
+            "id": 1671,
+            "name": "Bidplay Technologies LTD",
+            "purposes": [],
+            "legIntPurposes": [
+                2,
+                7,
+                9,
+                10
+            ],
+            "flexiblePurposes": [
+                2,
+                7,
+                9,
+                10
+            ],
+            "specialPurposes": [
+                1,
+                2
+            ],
+            "features": [
+                3
+            ],
+            "specialFeatures": [
+                2
+            ],
+            "cookieMaxAgeSeconds": null,
+            "usesCookies": false,
+            "cookieRefresh": false,
+            "urls": [
+                {
+                    "langId": "en",
+                    "privacy": "https://bidplay.ai/privacy-policy",
+                    "legIntClaim": "https://bidplay.ai/privacy-policy"
+                }
+            ],
+            "usesNonCookieAccess": false,
+            "dataRetention": {
+                "stdRetention": 365,
+                "purposes": [],
+                "specialPurposes": []
+            },
+            "dataDeclaration": [
+                1,
+                2,
+                3,
+                4,
+                8,
+                11
+            ],
+            "deviceStorageDisclosureUrl": "https://bidplay.ai/devicestorage.json"
+        },
         "1673": {
             "id": 1673,
             "name": "TapMind Technologies Private Limited",
@@ -66533,6 +66601,123 @@
                 6
             ],
             "deviceStorageDisclosureUrl": "https://beaconmetrics.app/device-storage.json"
+        },
+        "1678": {
+            "id": 1678,
+            "name": "AD4HEALTH",
+            "purposes": [
+                2,
+                3,
+                4,
+                5,
+                7,
+                9
+            ],
+            "legIntPurposes": [],
+            "flexiblePurposes": [],
+            "specialPurposes": [
+                1,
+                2
+            ],
+            "features": [
+                1,
+                2
+            ],
+            "specialFeatures": [],
+            "cookieMaxAgeSeconds": null,
+            "usesCookies": false,
+            "cookieRefresh": false,
+            "urls": [
+                {
+                    "langId": "fr",
+                    "privacy": "https://www.ad4health.com/privacy-policy-advertising",
+                    "legIntClaim": "https://www.ad4health.com/privacy-policy-advertising#interet-legitime"
+                },
+                {
+                    "langId": "en",
+                    "privacy": "https://www.ad4health.com/en/privacy-policy-advertising",
+                    "legIntClaim": "https://www.ad4health.com/en/privacy-policy-advertising#legitimate-interest"
+                }
+            ],
+            "usesNonCookieAccess": false,
+            "dataRetention": {
+                "stdRetention": 395,
+                "purposes": [],
+                "specialPurposes": []
+            },
+            "dataDeclaration": [
+                1,
+                2,
+                5,
+                6,
+                7,
+                8,
+                10,
+                11
+            ],
+            "deviceStorageDisclosureUrl": "https://pan.docdisplay.fr/static/tcf/device-storage.json"
+        },
+        "1679": {
+            "id": 1679,
+            "name": "ADTECH LAB d.o.o.",
+            "purposes": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "legIntPurposes": [
+                7,
+                8,
+                9,
+                10
+            ],
+            "flexiblePurposes": [
+                7,
+                8,
+                9
+            ],
+            "specialPurposes": [
+                1,
+                2
+            ],
+            "features": [
+                1
+            ],
+            "specialFeatures": [],
+            "cookieMaxAgeSeconds": 34560000,
+            "usesCookies": true,
+            "cookieRefresh": true,
+            "urls": [
+                {
+                    "langId": "en",
+                    "privacy": "https://dmp.adtechlab.eu/privacy",
+                    "legIntClaim": "https://dmp.adtechlab.eu/privacy"
+                },
+                {
+                    "langId": "hr",
+                    "privacy": "https://dmp.adtechlab.eu/privacy/hr",
+                    "legIntClaim": "https://dmp.adtechlab.eu/privacy/hr"
+                }
+            ],
+            "usesNonCookieAccess": true,
+            "dataRetention": {
+                "stdRetention": 397,
+                "purposes": [],
+                "specialPurposes": []
+            },
+            "dataDeclaration": [
+                1,
+                2,
+                3,
+                6,
+                8,
+                10,
+                11
+            ],
+            "deviceStorageDisclosureUrl": "https://dmp.adtechlab.eu/devicestorage.json"
         }
     }
 }
